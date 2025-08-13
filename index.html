@@ -1,0 +1,349 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Голубиная Община Владивостока — Википедия</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f8f9fa;
+            color: #202122;
+            line-height: 1.6;
+        }
+
+        .header {
+            background-color: #fff;
+            border-bottom: 1px solid #a2a9b1;
+            padding: 0.5em 1em;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #000;
+            text-decoration: none;
+        }
+
+        .logo-span {
+            color: #36c;
+        }
+
+        .search-box {
+            display: flex;
+            margin: 0 2em;
+            flex: 1;
+            max-width: 500px;
+        }
+
+        .search-input {
+            padding: 0.5em;
+            border: 1px solid #a2a9b1;
+            border-right: none;
+            width: 100%;
+            font-size: 0.9em;
+        }
+
+        .search-button {
+            background: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            border-left: none;
+            padding: 0.5em 1em;
+            cursor: pointer;
+            background: linear-gradient(to bottom, #ffffff 0%, #f8f9fa 100%);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1em;
+        }
+
+        .nav-link {
+            color: #0645ad;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1em;
+            gap: 2em;
+        }
+
+        .sidebar {
+            width: 200px;
+            background: #f6f6f6;
+            border: 1px solid #a2a9b1;
+            padding: 1em;
+            font-size: 0.9em;
+        }
+
+        .sidebar-title {
+            font-weight: bold;
+            margin-bottom: 0.5em;
+            color: #0645ad;
+        }
+
+        .sidebar-list {
+            list-style: none;
+            padding-left: 1em;
+        }
+
+        .sidebar-list li {
+            margin: 0.3em 0;
+        }
+
+        .sidebar-list a {
+            color: #0645ad;
+            text-decoration: none;
+        }
+
+        .sidebar-list a:hover {
+            text-decoration: underline;
+        }
+
+        .content {
+            flex: 1;
+            background: #fff;
+            border: 1px solid #a2a9b1;
+            padding: 2em;
+        }
+
+        .article-title {
+            font-size: 1.8em;
+            font-weight: normal;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 0.5em;
+            margin-bottom: 1em;
+        }
+
+        .article-content {
+            font-size: 0.95em;
+        }
+
+        .section-title {
+            font-size: 1.4em;
+            font-weight: normal;
+            margin: 1.5em 0 0.8em 0;
+            padding-bottom: 0.2em;
+            border-bottom: 1px solid #eaecf0;
+        }
+
+        .paragraph {
+            margin-bottom: 1em;
+            text-align: justify;
+        }
+
+        .infobox {
+            float: right;
+            width: 250px;
+            background: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            margin: 0 0 1em 1em;
+            padding: 0.5em;
+            font-size: 0.9em;
+        }
+
+        .infobox-title {
+            text-align: center;
+            font-weight: bold;
+            background: #eaecf0;
+            padding: 0.3em;
+            margin: -0.5em -0.5em 0.5em -0.5em;
+        }
+
+        .infobox-row {
+            display: flex;
+            margin-bottom: 0.3em;
+        }
+
+        .infobox-label {
+            font-weight: bold;
+            width: 40%;
+            padding-right: 0.5em;
+        }
+
+        .infobox-value {
+            width: 60%;
+        }
+
+        .footer {
+            background: #fff;
+            border-top: 1px solid #a2a9b1;
+            padding: 1em;
+            margin-top: 2em;
+            text-align: center;
+            font-size: 0.8em;
+            color: #54595d;
+        }
+
+        .categories {
+            margin-top: 1em;
+            padding-top: 1em;
+            border-top: 1px solid #eaecf0;
+        }
+
+        .category-link {
+            color: #0645ad;
+            text-decoration: none;
+            margin-right: 0.5em;
+        }
+
+        .category-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            
+            .sidebar {
+                width: 100%;
+            }
+            
+            .infobox {
+                float: none;
+                width: 100%;
+                margin: 0 0 1em 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">Википедия<span class="logo-span">.org</span></a>
+        <div class="search-box">
+            <input type="text" class="search-input" placeholder="Искать в Википедии">
+            <button class="search-button">Поиск</button>
+        </div>
+        <div class="nav-links">
+            <a href="#" class="nav-link">Создать статью</a>
+            <a href="#" class="nav-link">Справка</a>
+            <a href="#" class="nav-link">Войти</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-title">Навигация</div>
+            <ul class="sidebar-list">
+                <li><a href="#">Главная страница</a></li>
+                <li><a href="#">Содержание</a></li>
+                <li><a href="#">Избранные статьи</a></li>
+                <li><a href="#">Случайная статья</a></li>
+                <li><a href="#">Текущие события</a></li>
+            </ul>
+            
+            <div class="sidebar-title" style="margin-top: 1em;">Участие</div>
+            <ul class="sidebar-list">
+                <li><a href="#">Сообщество</a></li>
+                <li><a href="#">Форум</a></li>
+                <li><a href="#">Свежие правки</a></li>
+                <li><a href="#">Новые страницы</a></li>
+                <li><a href="#">Справка</a></li>
+            </ul>
+            
+            <div class="sidebar-title" style="margin-top: 1em;">Инструменты</div>
+            <ul class="sidebar-list">
+                <li><a href="#">Ссылки сюда</a></li>
+                <li><a href="#">Связанные правки</a></li>
+                <li><a href="#">Спецстраницы</a></li>
+                <li><a href="#">Постоянная ссылка</a></li>
+                <li><a href="#">Сведения о странице</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <h1 class="article-title">Голубиная Община Владивостока</h1>
+            
+            <div class="infobox">
+                <div class="infobox-title">Голубиная Община Владивостока</div>
+                <div class="infobox-row">
+                    <div class="infobox-label">Тип:</div>
+                    <div class="infobox-value">Деструктивный культ</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">Регион:</div>
+                    <div class="infobox-value">Владивосток, РФ</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">Основание:</div>
+                    <div class="infobox-value">Неизвестно</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">Идеология:</div>
+                    <div class="infobox-value">Орнитолатрия</div>
+                </div>
+                <div class="infobox-row">
+                    <div class="infobox-label">Лидеры:</div>
+                    <div class="infobox-value">Неизвестны</div>
+                </div>
+            </div>
+
+            <div class="article-content">
+                <h2 class="section-title">Введение</h2>
+                <p class="paragraph">Голубиная Община представляет собой деструктивный культ, предположительно функционирующий на территории города Владивостока, Российская Федерация. Деятельность данной организации характеризуется строгой иерархией, закрытостью, а также наличием специфических верований и ритуальных практик. Целью Общины, согласно доступной информации, является установление доминирования орнитологического вида <i>Columba livia domestica</i> (сизый голубь) над человеческим сообществом посредством комплексных мер, включающих индоктринацию, совершение подношений и актов устрашения.</p>
+
+                <h2 class="section-title">Организационная Структура и Идеология</h2>
+                <p class="paragraph">Точные данные об основателях Голубиной Общины отсутствуют. Предполагается, что формирование культа связано с антропоморфной интерпретацией поведенческих особенностей городской популяции голубей. Члены Общины, именуемые "Голубепоклонниками", исповедуют убеждение в сакральном статусе голубей, рассматривая их как высших существ, обладающих разумом и способностью к стратегическому планированию. Данная идеология формирует основу для поклонения и безусловного подчинения предполагаемым "воле" и "потребностям" голубей.</p>
+
+                <h2 class="section-title">Ритуальные Практики</h2>
+                <p class="paragraph">Ритуальная деятельность Голубиной Общины включает в себя:</p>
+                <p class="paragraph"><b>Церемония Овсяного Подношения:</b> Ежедневный обряд, проводимый на рассвете, в ходе которого производится ритуальное распределение овсяных хлопьев. Форма и расположение хлопьев, предположительно, имеют символическое значение, связанное с привлечением удачи и защитой от внешних угроз для голубей.</p>
+                <p class="paragraph"><b>Жертвоприношения Семечек:</b> Данный ритуал предполагает преподнесение отборных семян подсолнечника наиболее крупным и доминантным особям голубей. Допускается существование более сложных форм подношений на высших уровнях иерархии культа, однако конкретные сведения по этому вопросу отсутствуют.</p>
+                <p class="paragraph"><b>Пляска Голубя-Предвестника:</b> Церемониальный танец, исполняемый высокопоставленным членом Общины, облаченным в специализированный костюм, имитирующий внешний вид голубя. Ритуал направлен на установление контакта с "предками" и получение благословения на дальнейшую деятельность.</p>
+
+                <h2 class="section-title">Деструктивная Деятельность и Методы Воздействия</h2>
+                <p class="paragraph">Голубиная Община проявляет выраженную нетерпимость к лицам, демонстрирующим неуважительное отношение к голубям или препятствующим их деятельности. Такие лица идентифицируются как "Неугодные" и подвергаются систематическому преследованию, которое, предположительно, включает:</p>
+                <p class="paragraph"><b>Биологические атаки:</b> Целенаправленное загрязнение одежды, транспортных средств и жилых помещений Неугодных голубиным пометом.</p>
+                <p class="paragraph"><b>Экономический саботаж:</b> Организованные кражи продуктов питания, преимущественно хлебобулочных изделий, у Неугодных.</p>
+                <p class="paragraph"><b>Создание антисанитарных условий:</b> Массовое заселение жилых помещений, в частности балконов, с последующим строительством трудноудаляемых гнезд и накоплением отходов жизнедеятельности птиц.</p>
+                <p class="paragraph">Помимо вышеперечисленного, имеются неподтвержденные сведения о применении Общиной методов психологического давления и физического устранения Неугодных. В частности, упоминаются случаи бесследного исчезновения лиц, активно противодействовавших культу. Существуют теории о насильственной "голубизации" — трансформации людей в существ с разумом, но физиологией голубя, обреченных на вечное подчинение культу.</p>
+
+                <h2 class="section-title">Агентурная Сеть и Террористические Проявления</h2>
+                <p class="paragraph">Предполагается, что основная масса городской популяции голубей во Владивостоке функционирует как агентурная сеть Голубиной Общины. Эти особи осуществляют наблюдение, сбор информации и участвуют в скоординированных актах устрашения:</p>
+                <p class="paragraph"><b>Массовые воздушные атаки:</b> Внезапные и синхронизированные атаки голубей на граждан, приводящие к загрязнению и повреждению личного имущества.</p>
+                <p class="paragraph"><b>Психологическое воздействие:</b> Создание постоянного акустического фона (воркование) и визуального давления (синхронные перемещения больших стай), направленных на дестабилизацию психоэмоционального состояния населения.</p>
+                <p class="paragraph"><b>Манипуляции с общественным пространством:</b> Таинственные исчезновения продуктов питания с уличных объектов общепита в отсутствие видимых злоумышленников.</p>
+                <p class="paragraph"><b>Предполагаемое использование инфраструктуры:</b> Неподтвержденные данные указывают на возможное использование заброшенных подземных коммуникаций и промышленных объектов для создания сети тайных маршрутов и баз Общины.</p>
+
+                <h2 class="section-title">Заключение</h2>
+                <p class="paragraph">Голубиная Община представляет собой аномальное социокультурное явление с выраженными деструктивными чертами. Недостаток официальных данных о деятельности культа затрудняет его эффективное пресечение. Тем не менее, осведомленность населения о потенциальной угрозе и соблюдение мер предосторожности, таких как избегание провокационных действий в отношении городских голубей, могут способствовать минимизации рисков, связанных с деятельностью данной организации.</p>
+
+                <div class="categories">
+                    <b>Категории:</b>
+                    <a href="#" class="category-link">Культы</a>
+                    <a href="#" class="category-link">Владивосток</a>
+                    <a href="#" class="category-link">Орнитология</a>
+                    <a href="#" class="category-link">Социальные движения</a>
+                    <a href="#" class="category-link">Урбанистика</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>Материал из Википедии — свободной энциклопедии</p>
+        <p>Последнее изменение этой страницы: 15 декабря 2024 в 14:30</p>
+        <p>Текст доступен по лицензии Creative Commons Attribution-ShareAlike; в отдельных случаях могут действовать дополнительные условия.</p>
+    </footer>
+</body>
+</html>
+```
